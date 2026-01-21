@@ -1,0 +1,34 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "PT Sans", sans-serif;
+}
+
+/* rules  */
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+/* rules  */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  .logo {
+    font-size: 40px;
+    font-weight: 900;
+    font-style: italic;
+    > span {
+      color: rgb(98, 91, 91);
+    }
+  }
+  .nav {
+    
+  }
+  .header-icon {
+  }
+}

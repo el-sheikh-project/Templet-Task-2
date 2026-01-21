@@ -1,0 +1,53 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "PT Sans", sans-serif;
+}
+
+/* rules  */
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style: none;
+}
+/* rules  */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  .logo {
+    font-size: 40px;
+    font-weight: 900;
+    font-style: italic;
+    > span {
+      color: rgb(98, 91, 91);
+    }
+  }
+  .nav{
+ >ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    li{
+        padding:0 10px;
+        a{
+            font-size: 14px;
+            padding: 12px 10px;
+            ma
+            font-weight:400;
+        }
+    }
+ }
+  }
+  .header-icon {
+  }
+}

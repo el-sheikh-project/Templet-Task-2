@@ -1,0 +1,140 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "PT Sans", sans-serif;
+}
+
+/* rules  */
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+.section-title{
+text-transform: capitalize;
+font-size: 35px;
+text-align:center;
+margin-bottom: 30px;
+}
+.line{
+    width:50px;
+    height: 1px;
+    background-color:black;
+    margin:0 auto;
+}
+.line{
+    width:50px;
+    height: 1px;
+    background-color:black;
+    margin:0 auto;
+}
+.pd{
+    padding: 120px 0;
+}
+a {
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+}
+/* rules  */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 10px;
+  .logo {
+    font-size: 40px;
+    font-weight: 900;
+    text-transform: capitalize;
+    font-style: italic;
+    /* padding: 28px 0 21px ;  */
+    > span {
+      color: rgb(79, 72, 72);
+    }
+  }
+  .nav {
+    > ul {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      li {
+        padding: 12px 10px;
+        margin: 26px 0;
+        /* border: 1px solid green; */
+        a {
+          /* border: 1px solid blue; */
+          font-size: 14px;
+          font-weight: 600;
+          color: #333;
+          text-transform: capitalize;
+        }
+      }
+    }
+  }
+  .header-icon {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    i {
+      padding: 20px;
+      font-size: 22px;
+    }
+    .count {
+      position: relative;
+    }
+    .count::after {
+      content: "0";
+      width: 12px;
+      height: 12px;
+      border-radius: 60%;
+      background-color: rgb(98, 91, 91);
+      color: #fff;
+      font-size: 14px;
+      padding: 4px;
+      position: absolute;
+      top: 0;
+      right: 32%;
+      text-align: center;
+      line-height: inherit;
+    }
+  }
+}
+
+/* main */
+.main-content {
+  img {
+    width: 100%;
+  }
+}
+/* main */
+/* special */
+.special {
+  .special-content {
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    .card {
+        width: 23%;
+        >img{
+            width: 100%;
+        }
+      .card-info {
+        padding: 10px 0;
+        .card-disc {
+            color: #999;
+            text-transform: capitalize;
+
+        }
+        .card-title {
+            font-size: 21px;
+            font-weight: 300;
+        }
+      }
+    }
+  }
+}
+/* special */
